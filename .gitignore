@@ -1,0 +1,21 @@
+
+# Java compiled files
+*.class
+out/
+
+# Database credentials and local configuration
+.env
+*.properties
+
+# Tomcat generated files
+work/
+logs/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
